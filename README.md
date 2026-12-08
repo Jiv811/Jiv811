@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Jivan</h1>
 <h3 align="center">A passionate data analyst and software developer</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jiv811" alt="jiv811" /></a> </p>
-
 - 🔭 I’m currently working on **a climate-relief chatbot**
 
 - 🌱 I’m currently learning **PowerBI**
