@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Jivan</h1>
-<h3 align="center">A passionate data analyst and software developer</h3>
+<h3 align="center">A passionate data scientist and software developer</h3>
 
-- 🔭 I’m currently working on **a climate-relief chatbot**
+- 🔭 I’m currently building **a climate-relief chatbot**
 
 - 🌱 I’m currently learning **PowerBI**
 
